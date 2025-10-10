@@ -1,8 +1,8 @@
 # Signup Page
 
-## Feature Coming Soon
+feature coming soon
 
-### Data Requirements:
+data requirements:
 
 - email
 - firstName
